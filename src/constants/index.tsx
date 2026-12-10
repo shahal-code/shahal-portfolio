@@ -182,7 +182,7 @@ export const EXPERIENCE_LIST = [
   {
     title: "Software Engineering Trainee",
     company: "Brototype, Calicut",
-    period: "Present",
+    period: "Jan–Jun 2025",
     points: [
       "Engineered full-stack applications with React, Next.js, TypeScript, Node.js, Express, and NestJS featuring clean modular architecture.",
       "Architected Retrieval-Augmented Generation (RAG) pipelines, Groq LLM integrations, and Agentic AI workflows for intelligent context-aware applications.",
@@ -264,8 +264,8 @@ export const PROJECTS = [
   },
   {
     title: "TechKart",
-    description: "A highly scalable MERN stack e-commerce platform. Features include a dynamic product catalog, advanced multi-category filtering, real-time cart management, secure Razorpay payment integration, comprehensive order tracking, REST API, JWT-based authentication, and a robust admin dashboard for end-to-end inventory and order lifecycle management.",
-    tags: ["MongoDB", "Express", "React", "Node.js", "Razorpay", "Redux Toolkit", "REST API", "JWT"],
+    description: "An e-commerce app with server-rendered EJS pages, a product catalog, cart and order management, Razorpay checkout, session-based login, and an admin dashboard.",
+    tags: ["Node.js", "Express", "EJS", "MongoDB", "Razorpay"],
     image: "https://images.unsplash.com/photo-1557821552-17105176677c?w=400&auto=format&fit=crop&q=55",
     github: "https://github.com/shahal-code/FirstProject-TechKart",
     demo: "#",
