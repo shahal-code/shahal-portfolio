@@ -262,17 +262,29 @@ All colors MUST be HSL.
   }
 
   .animate-color-cycle {
-    background: linear-gradient(180deg, #ffffff 0%, #a1a1aa 100%);
+    background: linear-gradient(180deg, #000000 0%, #27272a 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     display: inline-block;
   }
 
   .animate-color-cycle-reverse {
-    background: linear-gradient(180deg, #e4e4e7 0%, #71717a 100%);
+    background: linear-gradient(180deg, #09090b 0%, #3f3f46 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     display: inline-block;
+  }
+
+  .dark .animate-color-cycle {
+    background: linear-gradient(180deg, #ffffff 0%, #a1a1aa 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .dark .animate-color-cycle-reverse {
+    background: linear-gradient(180deg, #e4e4e7 0%, #71717a 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
   }
 
   .custom-scrollbar::-webkit-scrollbar {

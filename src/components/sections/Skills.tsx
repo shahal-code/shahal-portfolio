@@ -184,8 +184,9 @@ const Skills = () => {
                         <span className="
                             text-transparent
                             bg-clip-text
-                            bg-gradient-to-r
-                            from-white 
+                            bg-gradient-to-b
+                            from-black to-zinc-700
+                            dark:from-white dark:to-zinc-400
                         ">
                             Proficiencies.
                         </span>

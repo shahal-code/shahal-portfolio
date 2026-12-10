@@ -82,7 +82,7 @@ const About = () => {
                     className="flex items-center justify-between cursor-pointer group"
                   >
                     <div className="space-y-1">
-                      <h4 className="text-lg font-bold text-foreground group-hover:text-white transition-colors">
+                      <h4 className="text-lg font-bold text-foreground group-hover:text-foreground dark:group-hover:text-white transition-colors">
                         {exp.title}
                       </h4>
                       <p className="text-xs font-mono text-muted-foreground">

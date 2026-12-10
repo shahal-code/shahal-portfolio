@@ -55,7 +55,7 @@ const Contact = () => {
       name: "WhatsApp",
       label: "Chat with Me",
       icon: MessageCircle,
-      url: `https://wa.me/919048867241`,
+      url: socialLinks.find((s: { name?: string; url?: string }) => s.name === "WhatsApp")?.url || "https://wa.me/917510107241",
       color: "rgba(37, 211, 102, 0.2)",
       iconColor: "#25D366"
     }

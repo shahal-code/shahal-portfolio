@@ -201,7 +201,7 @@ const Hero = ({ onOpenContact }: HeroProps) => {
                   href={CONTACT_INFO.social.find(s => s.name === "GitHub")?.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 flex items-center justify-center rounded-full bg-white/[0.05] text-foreground hover:text-white hover:bg-white/15 backdrop-blur-2xl transition-all duration-300 hover:scale-110 active:scale-95 border border-white/15 shadow-[0_4px_16px_rgba(0,0,0,0.2)]"
+                  className="w-12 h-12 flex items-center justify-center rounded-full bg-white/[0.05] text-foreground dark:hover:text-white hover:bg-black/10 dark:hover:bg-white/15 backdrop-blur-2xl transition-all duration-300 hover:scale-110 active:scale-95 border border-black/15 dark:border-white/15 shadow-[0_4px_16px_rgba(0,0,0,0.2)]"
                   aria-label="GitHub"
                 >
                  <Github className="w-6 h-6 text-[#181717] dark:text-white" />
@@ -213,7 +213,7 @@ const Hero = ({ onOpenContact }: HeroProps) => {
                   href={CONTACT_INFO.social.find(s => s.name === "WhatsApp")?.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 flex items-center justify-center rounded-full bg-white/[0.05] text-foreground hover:text-white hover:bg-white/15 backdrop-blur-2xl transition-all duration-300 hover:scale-110 active:scale-95 border border-white/15 shadow-[0_4px_16px_rgba(0,0,0,0.2)]"
+                  className="w-12 h-12 flex items-center justify-center rounded-full bg-white/[0.05] text-foreground dark:hover:text-white hover:bg-black/10 dark:hover:bg-white/15 backdrop-blur-2xl transition-all duration-300 hover:scale-110 active:scale-95 border border-black/15 dark:border-white/15 shadow-[0_4px_16px_rgba(0,0,0,0.2)]"
                   aria-label="WhatsApp"
                 >
                   <MessageCircle className="w-6 h-6" />
@@ -225,7 +225,7 @@ const Hero = ({ onOpenContact }: HeroProps) => {
                   href={CONTACT_INFO.social.find(s => s.name === "Instagram")?.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 flex items-center justify-center rounded-full bg-white/[0.05] text-foreground hover:text-white hover:bg-white/15 backdrop-blur-2xl transition-all duration-300 hover:scale-110 active:scale-95 border border-white/15 shadow-[0_4px_16px_rgba(0,0,0,0.2)]"
+                  className="w-12 h-12 flex items-center justify-center rounded-full bg-white/[0.05] text-foreground dark:hover:text-white hover:bg-black/10 dark:hover:bg-white/15 backdrop-blur-2xl transition-all duration-300 hover:scale-110 active:scale-95 border border-black/15 dark:border-white/15 shadow-[0_4px_16px_rgba(0,0,0,0.2)]"
                   aria-label="Instagram"
                 >
                   <Instagram className="w-6 h-6" />
@@ -284,7 +284,7 @@ const Hero = ({ onOpenContact }: HeroProps) => {
                 href={(contact.social?.find((s: any) => s.name === "GitHub") || contact.socials?.find((s: any) => s.name === "GitHub"))?.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-12 h-12 flex items-center justify-center rounded-full bg-white/[0.05] text-foreground hover:text-white hover:bg-white/15 backdrop-blur-2xl transition-all duration-300 hover:scale-110 active:scale-95 border border-white/15 shadow-[0_4px_16px_rgba(0,0,0,0.2)]"
+                className="w-12 h-12 flex items-center justify-center rounded-full bg-white/[0.05] text-foreground dark:hover:text-white hover:bg-black/10 dark:hover:bg-white/15 backdrop-blur-2xl transition-all duration-300 hover:scale-110 active:scale-95 border border-black/15 dark:border-white/15 shadow-[0_4px_16px_rgba(0,0,0,0.2)]"
                 aria-label="GitHub"
               >
 <Github className="w-6 h-6 text-[#181717] dark:text-white" />              </a>
@@ -295,7 +295,7 @@ const Hero = ({ onOpenContact }: HeroProps) => {
                 href={(contact.social?.find((s: any) => s.name === "WhatsApp") || contact.socials?.find((s: any) => s.name === "WhatsApp"))?.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-12 h-12 flex items-center justify-center rounded-full bg-white/[0.05] text-foreground hover:text-white hover:bg-white/15 backdrop-blur-2xl transition-all duration-300 hover:scale-110 active:scale-95 border border-white/15 shadow-[0_4px_16px_rgba(0,0,0,0.2)]"
+                className="w-12 h-12 flex items-center justify-center rounded-full bg-white/[0.05] text-foreground dark:hover:text-white hover:bg-black/10 dark:hover:bg-white/15 backdrop-blur-2xl transition-all duration-300 hover:scale-110 active:scale-95 border border-black/15 dark:border-white/15 shadow-[0_4px_16px_rgba(0,0,0,0.2)]"
                 aria-label="WhatsApp"
               >
                 <MessageCircle className="w-6 h-6" />
@@ -307,7 +307,7 @@ const Hero = ({ onOpenContact }: HeroProps) => {
                 href={(contact.social?.find((s: any) => s.name === "Instagram") || contact.socials?.find((s: any) => s.name === "Instagram"))?.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-12 h-12 flex items-center justify-center rounded-full bg-white/[0.05] text-foreground hover:text-white hover:bg-white/15 backdrop-blur-2xl transition-all duration-300 hover:scale-110 active:scale-95 border border-white/15 shadow-[0_4px_16px_rgba(0,0,0,0.2)]"
+                className="w-12 h-12 flex items-center justify-center rounded-full bg-white/[0.05] text-foreground dark:hover:text-white hover:bg-black/10 dark:hover:bg-white/15 backdrop-blur-2xl transition-all duration-300 hover:scale-110 active:scale-95 border border-black/15 dark:border-white/15 shadow-[0_4px_16px_rgba(0,0,0,0.2)]"
                 aria-label="Instagram"
               >
                 <Instagram className="w-6 h-6" />
